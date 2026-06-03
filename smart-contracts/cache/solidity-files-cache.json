@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Lili\\Desktop\\miniproject TY\\educhain-ai\\smart-contracts\\contracts\\DocumentStorage.sol": {
+      "lastModificationDate": 1777815800315,
+      "contentHash": "8b9b7c9b5a8e47a06d63b7ca9bca4bdb",
+      "sourceName": "contracts/DocumentStorage.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "DocumentStorage"
+      ]
+    }
+  }
+}

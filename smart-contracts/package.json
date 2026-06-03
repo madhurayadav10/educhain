@@ -1,0 +1,14 @@
+{
+  "name": "educhain-smart-contracts",
+  "version": "1.0.0",
+  "description": "EduChain Document Storage Smart Contract",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy-ganache": "hardhat run scripts/deploy.js --network ganache"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
+
